@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: BoltzTraP2
-  version: "26.11.2"
+  version: "26.11.3"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/${{ name | lower }}-${{ version }}.tar.gz
-  sha256: b87cab15ba9a1c23b07f854be2616d756853a6783ba1c4209be6d036050182d9
+  sha256: 72f0d879fe1a793699e6758bc313f4dd4a4d8558e6cc7b9b88586bb09332d916
   patches:
     - spglib.patch
 
